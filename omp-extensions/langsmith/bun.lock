@@ -1,0 +1,30 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "omp-langsmith",
+      "dependencies": {
+        "@langchain/langsmith-pi-extension": "0.3.0",
+        "langsmith": "0.11.8",
+      },
+    },
+  },
+  "packages": {
+    "@langchain/langsmith-pi-extension": ["@langchain/langsmith-pi-extension@0.3.0", "", { "dependencies": { "@langchain/plugins-base": "0.7.7", "langsmith": "^0.11.4", "zod": "^4.4.3" } }, "sha512-IvIvmKDINZtaatOLnwOVxLmZFbv9b8yRHmN47nZdKNNqU3YaX77BC0IDKzdlDxFNIMRp/jJmgHcjv1mMBgciUQ=="],
+
+    "@langchain/plugins-base": ["@langchain/plugins-base@0.7.7", "", { "peerDependencies": { "langsmith": "^0.11.4" }, "bin": { "langsmith-plugin-binary": "dist/cli.js" } }, "sha512-mRxmvMKwNcNKq12g/h64sJ30w1Crd764j8QOl81l71aFgdj2MOYP9M2D7FSFf3aUdpNtWQHB7O1I3lTF7UGTJQ=="],
+
+    "eventemitter3": ["eventemitter3@4.0.7", "", {}, "sha512-8guHBZCwKnFhYdHr2ysuRWErTwhoN2X8XELRlrRwpmfeY2jjuUN4taQMsULKUVo1K4DvZl+0pgfyoysHxvmvEw=="],
+
+    "langsmith": ["langsmith@0.11.8", "", { "dependencies": { "p-queue": "6.6.2" }, "peerDependencies": { "@opentelemetry/api": "*", "@opentelemetry/exporter-trace-otlp-proto": "*", "@opentelemetry/sdk-trace-base": "*", "openai": "*", "ws": ">=7" }, "optionalPeers": ["@opentelemetry/api", "@opentelemetry/exporter-trace-otlp-proto", "@opentelemetry/sdk-trace-base", "openai", "ws"] }, "sha512-rAskvQCNjwGqwjA9fOJGugZ1vLB66yaivxWGSTA9ldtF9+P00gvXH1DEr0kW798cyUyBlZolFO0kPb//zDNc7w=="],
+
+    "p-finally": ["p-finally@1.0.0", "", {}, "sha512-LICb2p9CB7FS+0eR1oqWnHhp0FljGLZCWBE9aix0Uye9W8LTQPwMTYVGWQWIw9RdQiDg4+epXQODwIYJtSJaow=="],
+
+    "p-queue": ["p-queue@6.6.2", "", { "dependencies": { "eventemitter3": "^4.0.4", "p-timeout": "^3.2.0" } }, "sha512-RwFpb72c/BhQLEXIZ5K2e+AhgNVmIejGlTgiB9MzZ0e93GRvqZ7uSi0dvRF7/XIXDeNkra2fNHBxTyPDGySpjQ=="],
+
+    "p-timeout": ["p-timeout@3.2.0", "", { "dependencies": { "p-finally": "^1.0.0" } }, "sha512-rhIwUycgwwKcP9yTOOFK/AKsAopjjCakVqLHePO3CC6Mir1Z99xT+R63jZxAT5lFZLa2inS5h+ZS2GvR99/FBg=="],
+
+    "zod": ["zod@4.6.7", "", {}, "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg=="],
+  }
+}

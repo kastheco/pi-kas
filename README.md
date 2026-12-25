@@ -47,6 +47,15 @@ link it instead of copying. pi reads `~/.agents/skills` too, and it only skips t
 | codex | `$relax` |
 | pi, omp | `/relax` or `/skill:relax` |
 
+## langsmith tracing for omp
+
+`omp-extensions/langsmith/` sends omp sessions to langsmith. sessions outside the `allow` directories in `~/.omp/agent/langsmith.json` start muted, so they send timing and usage but no content. secrets in known formats are redacted before upload. `/langsmith-tracing mute` and `unmute` override it until the directory changes.
+
+```bash
+(cd omp-extensions/langsmith && bun install)
+ln -s "$PWD/omp-extensions/langsmith" ~/.omp/agent/extensions/langsmith
+```
+
 ## layout
 
 - `extensions/` custom slash commands and runtime behavior
